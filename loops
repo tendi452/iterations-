@@ -1,0 +1,38 @@
+loops 
+
+while loop 
+while <condition>
+      <statements>
+
+num = 0
+
+while num =< 19 :
+      num += 1  # num = num + 1 
+
+total = 0 
+
+user_input = int(input("Please enter a number (-1 to exit) : "))
+
+if user_input == -1 :
+   print(total)
+   break 
+
+# infinite
+
+while True :
+    number = int(input("please enter a number (-1 to exit) : "))
+    total += number 
+
+    if number == -1 :
+    print(total)
+    break 
+
+
+For <iteration> in 
+word = "black" 
+for y in word :
+    print(y)
+
+value = 9 
+for x in range(value) :
+    print(x)
